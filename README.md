@@ -1,8 +1,8 @@
 # Tik, Tik Boom! — 3D Animation
 
-![Project Preview](previews/cover.webp)
+[![Watch the Final Animation](previews/cover.webp)](https://youtu.be/YKByHo0Ix8s)
 
-**[▶ Watch the Final Animation](https://github.com/Rugile-Viz/tik-tik-boom-3d-animation/releases/download/v1.0.0/TikTikBoom.mp4)**
+**[▶ Watch the Final Animation on YouTube](https://youtu.be/YKByHo0Ix8s)**
 
 ## About
 
