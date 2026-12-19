@@ -2,7 +2,7 @@
 
 ![Project Preview](previews/cover.webp)
 
-**[▶ Watch the Final Animation](tik-tik-boom.mp4)**
+**[▶ Watch the Final Animation](https://github.com/Rugile-Viz/tik-tik-boom-3d-animation/releases/download/v1.0.0/TikTikBoom.mp4)**
 
 ## About
 
