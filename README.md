@@ -1,6 +1,8 @@
 # Tik, Tik Boom! — 3D Animation
 
-![Final 3D animation render](previews/cover.webp)
+![Project Preview](previews/cover.webp)
+
+**[▶ Watch the Final Animation](tik-tik-boom.mp4)**
 
 ## About
 
@@ -36,6 +38,11 @@ Character rigs were created using Rigify, with weight painting to refine mesh de
 ## Tools
 
 Blender · Rigify · BlenderKit · Cycles · DaVinci Resolve
+
+## Project Files
+
+- [Download Blender Project](../../releases)
+- [Final Animation (MP4)](tik-tik-boom.mp4)
 
 ## Authors
 
